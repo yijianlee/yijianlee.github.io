@@ -1,5 +1,5 @@
 # yijianlee.github.io
 
-Personal homepage of Yijian Li.
+Personal homepage of yijian li.
 
 **Live site:** https://yijianlee.github.io
